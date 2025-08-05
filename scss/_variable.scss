@@ -1,0 +1,13 @@
+@mixin size($width, $height, $margin, $padding) {
+  width: $width;
+  height: $height;
+  margin: $margin;
+  padding: $padding;
+}
+
+@mixin fon($font, $fw, $color, $padding) {
+  font-size: $font;
+  color: $color;
+  padding: $padding;
+  font-weight: $fw;
+}

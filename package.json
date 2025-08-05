@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "live-server": "^1.2.2",
+    "sass": "^1.89.2",
+    "swiper": "^11.2.10"
+  },
+  "name": "puma-new",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch scss/ -o css/ --recursive "
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": ""
+}
